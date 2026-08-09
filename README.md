@@ -1,48 +1,51 @@
-# HabitVault
+# ⚡ Dayforge — Build Better Days
 
-A minimalistic, discipline-first habit tracker for Android.
+> **Plan ➔ Do ➔ Track ➔ Reflect ➔ Improve**
 
-## Description
+Dayforge is a lightweight, privacy-first, 100% offline habit-tracking system for Android. Built with modern Android standards, it helps users build true consistency without AI bloat, subscriptions, accounts, cloud sync, or privacy invasion.
 
-HabitVault is a production-quality Android habit tracker built for discipline, not gamification.
+---
 
-Unlike apps that reward you with streaks and confetti, HabitVault uses a **Discipline Score** — a weighted, rolling measure of consistency that punishes patterns of failure exponentially while rewarding sustained effort. Below 70? You're failing. No participation trophies.
+## ✨ Features
 
-## Core Principles
+- 📅 **Interactive Calendar & Daily History**: Visual status indicators (Completed, Missed, Rest) with local relative date resilience.
+- 🎯 **Flexible Habit Frequencies**:
+  - **Daily**: Standard daily habits.
+  - **Specific Days**: Choose exact days of the week.
+  - **Interval**: Repeat every $N$ days.
+  - **Weekly Consistency**: Set target occurrences per week (e.g., 4×/week) with consecutive weekly consistency streaks.
+- ⚡ **Habit Stacking**: Link habits together (*"After Morning Coffee ➔ Do 10 Min Meditation"*).
+- 🔋 **Daily Energy & Sleep Tracking**: Optional local daily check-ins to correlate energy and sleep with performance.
+- 📓 **Daily Journal**: Integrated lightweight daily journaling with autosave.
+- 📊 **Discipline Score & Insights**: 50/30/20 recency-weighted discipline engine with data-driven pattern analysis.
+- 📦 **Quick-Start Templates**: Pre-curated habit stacks for Morning Routines, Fitness, Student, Reading, Mindfulness, & Sleep Hygiene.
+- 🏷️ **Categories & Search**: Organize by Health, Fitness, Study, Mindfulness, & Personal with instant real-time filtering.
+- 💾 **Local Backup & Restore**: Full JSON export/import — your data never leaves your device.
 
-- **Offline-first** — works without internet, ever
-- **Privacy-first** — no accounts, no cloud, no ads, no tracking
-- **Discipline over streaks** — consistency matters more than perfect runs
-- **Minimal UI** — one-tap completion, no clutter, no distractions
+---
 
-## Features
+## 🔒 Privacy Philosophy
 
-| Feature | Status |
-|---------|--------|
-| One-tap habit completion | ✅ |
-| Discipline score engine | ✅ |
-| Streak tracking | ✅ |
-| Dark mode | ✅ |
-| Local persistence (Room/SQLite) | ✅ |
-| Habit reordering | ✅ |
-| Daily journal | ✅ |
-| Goal setting | ✅ |
-| Statistics dashboard | ✅ |
-| Data export | ✅ |
+- 🚫 **100% Offline / Local-First**: No servers, APIs, or internet required.
+- 🔒 **Zero Tracking**: No telemetry, analytics, Firebase, or third-party SDKs.
+- 👤 **No Accounts**: No logins, email sign-ups, or passwords.
+- 💸 **No Ads / No Subscriptions**: Clean, local-first open code.
 
-## Tech Stack
+---
 
-| Layer | Technology |
-|-------|------------|
-| Language | Kotlin 1.9.22 |
-| UI | Jetpack Compose + Material3 |
-| Architecture | MVVM + Clean Architecture |
-| Database | Room (SQLite) |
-| DI | Hilt |
-| Async | Kotlin Coroutines + Flow |
-| Build | Gradle 8.4 |
+## 🛠️ Tech Stack & Architecture
 
-## Build Locally
+- **Language**: Kotlin
+- **UI Framework**: Jetpack Compose + Material 3 (Dynamic Theme support)
+- **Architecture**: MVVM + Clean Architecture principles
+- **Database**: Room Database (with safe, non-destructive schema migrations)
+- **Dependency Injection**: Dagger Hilt
+- **Asynchrony**: Kotlin Coroutines + StateFlow / Flow
+- **Compatibility**: Android 9.0+ (API Level 28+) with Java 8+ desugaring
+
+---
+
+## ⚙️ Building Locally
 
 ### Prerequisites
 
@@ -59,15 +62,11 @@ Unlike apps that reward you with streaks and confetti, HabitVault uses a **Disci
 ./gradlew assembleRelease
 
 # Run tests
-./gradlew test
+./gradlew testDebugUnitTest
 ```
 
-APK output:
-- Debug: `app/build/outputs/apk/debug/app-debug.apk`
-- Release: `app/build/outputs/apk/release/app-release.apk`
+---
 
-## License
+## 📄 License
 
-Distributed under the MIT License.
-
-Built with discipline. No compromises.
+Distributed under the MIT License. Built with discipline.
